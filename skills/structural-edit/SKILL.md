@@ -7,7 +7,7 @@ description: |
   sections, orphan examples, internal contradiction, sections without a job.
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Structural Edit: does the piece build, or just run?

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+Evaluator pass baseline: version bump only, no behavior change.
+
 ## 1.0.0
 
 Initial release. Three skills:

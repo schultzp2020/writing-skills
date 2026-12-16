@@ -7,7 +7,7 @@ description: |
   tense drift, term swap, style-sheet drift, seam test.
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Voice Consistency: one voice, start to finish
