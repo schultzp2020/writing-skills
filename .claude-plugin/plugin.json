@@ -1,0 +1,18 @@
+{
+  "name": "writing-skills",
+  "description": "Three agent skills for editing prose you already wrote: line-level tightening, whole-piece unity, and structure.",
+  "version": "1.0.0",
+  "author": {
+    "name": "schultzp2020",
+    "url": "https://github.com/schultzp2020"
+  },
+  "homepage": "https://github.com/schultzp2020/writing-skills",
+  "repository": "https://github.com/schultzp2020/writing-skills",
+  "license": "MIT",
+  "keywords": ["writing", "editing", "prose", "style", "developmental-edit"],
+  "skills": [
+    "./skills/line-editor",
+    "./skills/voice-consistency",
+    "./skills/structural-edit"
+  ]
+}

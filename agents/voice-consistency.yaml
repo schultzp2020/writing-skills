@@ -1,0 +1,4 @@
+interface:
+  display_name: "Voice Consistency"
+  short_description: "One voice from first line to last"
+  default_prompt: "Use $voice-consistency to find everywhere this draft stops sounding like one author."

@@ -1,0 +1,15 @@
+{
+  "name": "writing-skills",
+  "private": true,
+  "description": "Three agent skills for editing prose you already wrote: line-level, unity, and structural.",
+  "license": "MIT",
+  "repository": "github:schultzp2020/writing-skills",
+  "keywords": ["pi-package"],
+  "pi": {
+    "skills": [
+      "./skills/line-editor",
+      "./skills/voice-consistency",
+      "./skills/structural-edit"
+    ]
+  }
+}

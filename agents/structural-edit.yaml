@@ -1,0 +1,4 @@
+interface:
+  display_name: "Structural Edit"
+  short_description: "Developmental pass: order, pacing, spine"
+  default_prompt: "Use $structural-edit to tell me whether this draft builds, or just runs — and propose the restructure."

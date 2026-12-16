@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "writing-skills",
+  "owner": {
+    "name": "schultzp2020",
+    "url": "https://github.com/schultzp2020"
+  },
+  "description": "Install Writing Skills as a Claude plugin.",
+  "plugins": [
+    {
+      "name": "writing-skills",
+      "source": "./",
+      "description": "Three agent skills for editing prose you already wrote: line-level tightening, whole-piece unity, and structure.",
+      "license": "MIT",
+      "keywords": ["writing", "editing", "prose", "style", "developmental-edit"]
+    }
+  ]
+}

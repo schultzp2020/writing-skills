@@ -1,0 +1,4 @@
+interface:
+  display_name: "Line Editor"
+  short_description: "Line-level tightening, voice kept"
+  default_prompt: "Use $line-editor to tighten this draft without flattening its voice."
