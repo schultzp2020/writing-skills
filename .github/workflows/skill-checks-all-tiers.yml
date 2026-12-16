@@ -6,14 +6,10 @@ name: Skill checks (all tiers)
     - skills/**
     - .github/workflows/skill-checks-all-tiers.yml
     - .github/workflows/feedback-all-tiers.yml
-  push:
-    branches:
-    - main
-    paths:
-    - skills/**
-    - .github/workflows/skill-checks-all-tiers.yml
-    - .github/workflows/feedback-all-tiers.yml
   workflow_dispatch: null
+concurrency:
+  group: skill-checks-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
   id-token: write
@@ -21,11 +17,11 @@ permissions:
   actions: read
 jobs:
   skills:
-    uses: NVIDIA/SkillEvaluator/.github/workflows/evaluate-all-tiers.yml@61e24b500911f893b87ffe1d0ef7a8d40b1c5066
+    uses: NVIDIA/SkillEvaluator/.github/workflows/evaluate-all-tiers.yml@4ed3aecd24d368b74e9e9ea21fac08a104723667
     with:
       tiers: 1,2,3
       paths: skills
-      min-score: 70
+      min-score: 85
       scan-mode: auto
       env-mode: docker
       provider: openai
@@ -38,16 +34,16 @@ jobs:
       tools-ref: 4ed3aecd24d368b74e9e9ea21fac08a104723667
       image: ghcr.io/nvidia/skillevaluator-tier1@sha256:8302f0d2674759782bc8f59ed78ce4a1ba3de1c4bd01e3c1c17025780f92d674
       n-attempts: 1
-      n-concurrent: 1
+      n-concurrent: 4
       timeout-minutes: 300
       environment: skillevaluator
       tier1-llm: true
       tier1-provider: openai
       tier1-model: gpt-6-luna
       tier3-provider: openai-compatible
-      tier3-model: rits/zai-org/glm-5-3
+      tier3-model: rits/thinkingmachines/Inkling-2-Small
       tier3-base-url: https://api.enmaas.devshift.net/v1
-      agent-models: opencode=openai/rits/zai-org/glm-5-3
+      agent-models: opencode=openai/rits/thinkingmachines/Inkling-2-Small
     secrets:
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
       LLM_API_KEY: ${{ secrets.ENMAAS_API_KEY }}
