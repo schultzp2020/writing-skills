@@ -16,7 +16,5 @@ jobs:
       - uses: astral-sh/setup-uv@v10.4.2
         with:
           version: "0.13.17"
-      - name: Install Python from .python-version
-        run: uv python install
       - name: Check package files
         run: uv run --no-project scripts/validate-package.py

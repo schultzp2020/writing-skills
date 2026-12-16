@@ -75,4 +75,4 @@ The workflow runs in the `skillevaluator` environment. To enable it on a fork or
 
 ## Development
 
-`scripts/validate-package.py` checks both manifest JSONs parse, every skill's frontmatter (name matches its directory, description and version present), and the README/CHANGELOG mention all three skills. Run it before pushing. Python is pinned by `.python-version` (read by CI). GitHub Actions are SHA-pinned and locked by `.github/workflows/actions.lock` — regenerate with `gh actions-lock` after touching a workflow.
+`scripts/validate-package.py` checks both manifest JSONs parse, every skill's frontmatter (name matches its directory, description and version present), and the README/CHANGELOG mention all three skills. Run it before pushing. CI needs no Python setup — uv resolves a compatible interpreter on demand. GitHub Actions are SHA-pinned and locked by `.github/workflows/actions.lock` — regenerate with `gh actions-lock` after touching a workflow.
