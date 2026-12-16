@@ -67,6 +67,12 @@ These constraints are deliberate; keep them when editing the repo:
 - **Propose first.** None of the three rewrites before approval, except when the caller explicitly asked for application (embedded mode).
 - **Sources embedded, honestly.** What is quoted is quoted; what is paraphrased is marked as such; editions are named.
 
+## Skill evaluation
+
+Each skill ships with an `evals/` folder (`EVAL.md` guidance plus `evals.json` dataset of 12 cases) run by [NVIDIA SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) in CI: `.github/workflows/skill-checks-all-tiers.yml` (tiers 1, 2, 3; min score 70) and `.github/workflows/feedback-all-tiers.yml` (annotates failures on PRs). Both are pinned to reviewed SHAs and kept current by Dependabot (the `skillevaluator` group; the rest by the `github-actions` group).
+
+The workflow runs in the `skillevaluator` environment. To enable it on a fork or a fresh clone, create that environment with two secrets: `OPENAI_API_KEY` and `ENMAAS_API_KEY`. CI passes without them only for the `Check package` job; the SkillEvaluator job will fail closed on PRs that need it.
+
 ## Development
 
-`scripts/validate-package.py` checks both manifest JSONs parse, every skill's frontmatter (name matches its directory, description and version present), and the README/CHANGELOG mention all three skills. Run it before pushing.
+`scripts/validate-package.py` checks both manifest JSONs parse, every skill's frontmatter (name matches its directory, description and version present), and the README/CHANGELOG mention all three skills. Run it before pushing. Python is pinned by `.python-version` (read by CI). GitHub Actions are SHA-pinned and locked by `.github/workflows/actions.lock` — regenerate with `gh actions-lock` after touching a workflow.
