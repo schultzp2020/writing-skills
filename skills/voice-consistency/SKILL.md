@@ -74,10 +74,10 @@ Match the user's sample; without one, the dominant voice of the document itself 
 ```text
 > user: "this reads like two authors. check the blog draft in post.md." (file mode)
 
-→ Phase 1: file read in chunks; all sections covered; map: §1–§4 casual blog, §5 drifts formal (register whiplash); tense fine; term swap: "signup" / "sign-up" / "enrollment" — one thing, three names.
+→ Phase 1: file read in chunks; all sections covered; map: sections 1–4 casual blog, section 5 drifts formal (register whiplash); tense fine; term swap: "signup" / "sign-up" / "enrollment" — one thing, three names.
 → flags: §1 register whiplash (section 5), §9 term swap doc-wide.
-→ Keep: §3's deadline joke (deliberate comic aside at a scene break).
-→ proposal: unify section 5 into the casual register; pick "signup"; keep §3; seam test across the seams after applying; report sections covered.
+→ Keep: Section 3's deadline joke (deliberate comic aside at a scene break).
+→ proposal: unify section 5 into the casual register; pick "signup"; keep Section 3; seam test across the seams after applying; report sections covered.
 
 ```
 ```text
