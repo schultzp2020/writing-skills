@@ -29,7 +29,7 @@ Does not edit sentences. Cannot reconcile a contradiction between competing clai
 |---|---|---|
 | File unreadable | Path wrong or permissions | Say so, name uncovered sections |
 | Purpose unstated | Author did not give one | Ask one line; audience is the proxy |
-| Conflicting restructure cues | Author said overwrite after approving a new file | Author's latest explicit word wins; new file otherwise |
+| Conflicting restructure cues | Author said overwrite after approving a new file | Author's latest explicit word wins; new file otherwise. If the two genuinely conflict, ask one line before applying — never guess, never apply. |
 
 ## How to work
 
@@ -88,6 +88,9 @@ Match the piece's dominant register in any added connective tissue (signposts, t
 > user: "embedded: I'm another agent assembling a PR description — background first, then decision, then diff summary. Here's my draft." (embedded)
 → embedded mode never applies changes — returns the plan only: background → decision → diff summary, written outline for the owner to apply.
 → claims preserved; nothing applied; the owner's sign-off is the authorization; no questions back unless the plan cannot be formed.
+
+**Other phrasings that fire it:** "does this long post build or just run?" · "tighten the order, the sections feel off" · "review the structure of the attached draft" · "this reads well but argues nothing" (implicit; same workflow).
+**Boundary cases — no fire, or a redirect:** "fix this paragraph's rhythm" (sentence-level; decline and name the out-of-scope line) · "rewrite this sentence" (line edit; decline) · "proofread for typos" (not structure; decline) · "restructure my SF novel" (fiction withholding is legal — the buried-thesis rule does not apply).
 
 ```
 ## The flag vocabulary
