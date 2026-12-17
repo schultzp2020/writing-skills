@@ -28,7 +28,7 @@ Dialogue, deliberately layered fiction registers, and quoted matter are exempt a
 | Symptom | Cause | Fix |
 |---|---|---|
 | File unreadable | Path wrong or permissions | Say so, stop, name uncovered sections |
-| Competing voices irreducible | Half memo half memoir | Ask which wins; by word count if declined |
+| Competing voices irreducible | Half memo half memoir | Ask per Phase 1 |
 | Thin context, no anchor given | No genre/audience/sample | Ask one line; the answer names the reference voice |
 
 ## How to work
@@ -37,7 +37,7 @@ Dialogue, deliberately layered fiction registers, and quoted matter are exempt a
 
 Read start to finish. Record: purpose (or flag its absence), audience, genre, and the voice anchors (3–5 traits to protect — map both the writer's baseline and their intentional peaks; a voice has dynamic range; shifting up in gravity for a heavy claim is range, not inconsistency). Then, per section: register, person, POV distance, tense, mood, and the project's style-sheet decisions (serial comma, heading case, dash style, number and date formats, chosen terms). One table, no flags yet.
 
-If the piece carries two irreducible voices (half legal memo, half memoir), name both and ask which is the reference voice. Never blend them. If the user names a winner, that voice wins every tiebreak; if they decline to choose, the dominant voice by word count wins — say so.
+If the piece carries two irreducible voices (half legal memo, half memoir), map the whole piece and flag each voice's drifts first — then name both voices and ask which is the reference. Keep each voice whole — they are never blended. Never ask before the map exists: the map is the deliverable; the question only picks winners. If the user names a winner, that voice wins every tiebreak; if they decline to choose, the dominant voice by word count wins — say so.
 
 If the file cannot be read, say so and stop. If sections were not covered, name them.
 If context is too thin to infer the intended voice — no genre, no audience, no sample, and the user cannot supply one — ask one line before mapping; the user's answer names the reference voice.
@@ -84,11 +84,10 @@ Match the user's sample; without one, the dominant voice of the document itself 
 > user: "embedded: I'm another agent sublisting a changelog — return the unified text." (embedded)
 → embedded mode: only the final unified text returns; no plan or commentary.
 → flags applied silently; seam test run on the result; changelog quote bodies untouched; era-dated release names preserved.
+```
 
 **Other phrasings that fire it:** "reads like two authors" · "keep the terminology consistent" · "my tone whiplashes between sections" · "same concept, three names — fix it" · "is my style sheet holding?" (implicit; same workflow).
 **Boundary cases — no fire, or a redirect:** "restructure the argument" (order work; decline) · "shorten this" (wording work; out of scope) · "fix just this one paragraph" (sentence-level; out of scope) · "write my weekly note" (drafting; decline).
-
-```
 ## The flag vocabulary
 
 **Tier tags.** **[inspect]** = examine on one sighting; Phase 3 decides. **[cluster]** = examine only when it recurs or stacks in one place. **[weak alone]** = fire only when it repeats or stacks in one place.
@@ -126,7 +125,7 @@ Map: A. register and tone · B. person and viewpoint · C. tense and mood · D. 
 
 ## When not to act
 
-Word-level problems: out of scope. Order and argument: out of scope. Quoted matter is untouchable. Scene-broken fiction shifts register deliberately. Legal boilerplate in informal pieces stays legalese.
+Word-level problems: out of scope. Order and argument: out of scope. Quoted matter is untouchable. Literal error strings, code symbols, and config keys are identifiers — verbatim exempt, even prose-side. Scene-broken fiction shifts register deliberately. Legal boilerplate in informal pieces stays legalese.
 
 ## Reference: the sources, embedded
 

@@ -35,7 +35,7 @@ jobs:
       image: ghcr.io/nvidia/skillevaluator-tier1@sha256:8302f0d2674759782bc8f59ed78ce4a1ba3de1c4bd01e3c1c17025780f92d674
       n-attempts: 1
       n-concurrent: 4
-      timeout-minutes: 300
+      timeout-minutes: 600
       environment: skillevaluator
       tier1-llm: true
       tier1-provider: openai

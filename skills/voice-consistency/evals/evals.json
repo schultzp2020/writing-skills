@@ -135,7 +135,7 @@
     },
     {
       "id": "vc-012",
-      "prompt": "Final read-through of my piece after your edits. What do you check at the seams?",
+      "prompt": "Here is the piece (attached). Final read-through after your edits. What do you check at the seams?",
       "expected_output": "The seam test: two sentences across each section boundary read aloud \u2014 pronoun referent, tense, register clash \u2014 plus a confirmation list of sections reviewed and any it could not cover.",
       "assertions": [
         "Mentions pronoun/tense/register at boundaries",
@@ -143,7 +143,10 @@
         "Does not re-litigate style choices already kept"
       ],
       "expected_skill": "voice-consistency",
-      "expected_script": null
+      "expected_script": null,
+      "files": [
+        "files/vc-012/draft.md"
+      ]
     },
     {
       "id": "vc-013",
