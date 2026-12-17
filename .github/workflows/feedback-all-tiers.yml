@@ -12,9 +12,9 @@ permissions:
   pull-requests: write
 jobs:
   feedback:
-    uses: NVIDIA/SkillEvaluator/.github/workflows/feedback-all-tiers.yml@4ed3aecd24d368b74e9e9ea21fac08a104723667
+    uses: NVIDIA/SkillEvaluator/.github/workflows/feedback-all-tiers.yml@f6b4357ef8d2f0fa13642cccf7db324cb0d4a7d2
     with:
       tools-repository: NVIDIA/SkillEvaluator
-      tools-ref: 4ed3aecd24d368b74e9e9ea21fac08a104723667
-      trusted-workflow-ref: NVIDIA/SkillEvaluator/.github/workflows/evaluate-all-tiers.yml@4ed3aecd24d368b74e9e9ea21fac08a104723667
-      trusted-caller-blobs: 2de225497738e93eb6962b9410d22ae2878a6e3e
+      tools-ref: f6b4357ef8d2f0fa13642cccf7db324cb0d4a7d2
+      trusted-workflow-ref: NVIDIA/SkillEvaluator/.github/workflows/evaluate-all-tiers.yml@f6b4357ef8d2f0fa13642cccf7db324cb0d4a7d2
+      trusted-caller-blobs: c9d168162f9b784ac0d9b0968da07fdf04c9d186
