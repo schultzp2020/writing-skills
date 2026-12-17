@@ -118,9 +118,6 @@ Informal text is often fine already; its register is lowercase, fragments, empha
 **Boundary cases — no fire, or a redirect:** "write this from scratch" (drafting; decline) · "is this claim accurate?" (fact-check; decline) · "restructure the argument" (order work; out of scope) · "turn this into an outline" (order work; out of scope).
 
 ```
-## Flag vocabulary
-`references/flag-vocabulary.md` holds the full map and all 36 flags.
-
 ## When not to act
 
 These flags describe default failures, and a person can use any construction on purpose. Leave a flagged phrase alone inside a quotation, a title, a proper name, or a passage that discusses the phrase rather than uses it. Spoken-register pieces keep their performance choices: the staged wind-up that works on stage, the deliberate fragment, the repetition that is a refrain.

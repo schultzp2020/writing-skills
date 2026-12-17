@@ -1,9 +1,6 @@
 # line-editor: flag vocabulary
 
-Each flag names its source inline (Lanham step, Digital.gov, Orwell, Williams, Zinsser, Dreyer); full citations in the `## Source` section of SKILL.md. Families:
-
-
-Map: A cut · B actor · C Orwell · D flow · E register. Sources inline; full citations at the end.
+Map: A cut · B actor · C Orwell · D flow · E register. Sources inline; full citations in the `## Source` section of SKILL.md.
 
 **Tier tags.** **[inspect]** = examine on one sighting; Phase 3 decides. **[cluster]** = examine only when it recurs or stacks in one place. **[weak alone]** = fire only when it repeats or stacks in one place.
 

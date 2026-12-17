@@ -56,7 +56,7 @@ npx skills add schultzp2020/writing-skills --global --agent '*'
 
 All three read the whole piece before flagging anything, group findings by pattern with before/after examples, and wait for approval before touching text — except embedded mode — line-editor and voice-consistency return the final text only; structural-edit returns a plan only. File mode changes prose only: code blocks, inline code, commands, paths, YAML metadata, data, and link targets stay verbatim.
 
-Each skill carries its sources inline (Lanham, Digital.gov, Orwell, Williams, Zinsser, Dreyer, Pinker): verified quotations where marked, paraphrase elsewhere, full citations at the end of each file. No network fetch is needed to run them. line-editor keeps its 36-flag vocabulary in `references/flag-vocabulary.md` (progressive disclosure); SKILL.md stays lean and the flag list loads on demand.
+Each skill carries its sources inline (Lanham, Digital.gov, Orwell, Williams, Zinsser, Dreyer, Pinker): verified quotations where marked, paraphrase elsewhere, full citations at the end of each file. No network fetch is needed to run them. All three keep their flag vocabulary in `references/flag-vocabulary.md` (progressive disclosure); SKILL.md stays the workflow, not a laundry list.
 
 ## House rules
 
