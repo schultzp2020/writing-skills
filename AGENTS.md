@@ -10,7 +10,7 @@ Keep each skill portable. Do not write instructions that limit it to one agent v
 
 ## Key files
 
-- `skills/<name>/SKILL.md` — portable YAML frontmatter, the phases, the flag vocabulary, the restraint gate, the embedded sources.
+- `skills/<name>/SKILL.md` — portable YAML frontmatter, the phases, the restraint gate, the embedded sources. `skills/line-editor/references/flag-vocabulary.md` — line-editor's 36-flag vocabulary, loaded on demand (progressive disclosure); other skills inline their flags.
 - `README.md` — installation, use, the three-skill pipeline.
 - `CHANGELOG.md` — release notes, newest first. Keep old notes as they shipped.
 - `package.json` — pi package manifest; `pi.skills` points at the three skill directories. Do not add a `version` field.
@@ -25,11 +25,11 @@ Keep each skill portable. Do not write instructions that limit it to one agent v
 ## Invariants (do not break)
 
 - **Skills never reference each other.** A skill must not name a sibling, call one, or delegate to one. If they share machinery, duplicate it. The house rule is no cross-references, period.
-- **Each skill is self-contained:** its tier legend (`[strong]` / `[cluster]` / `[weak alone]`, where used), restraint gate, injection guard, and return modes are defined in the file itself.
+- **Each skill is self-contained:** its tier legend (`[inspect]` / `[cluster]` / `[weak alone]`), restraint gate, injection guard, and return modes are defined in the file itself. Reference files travel with the skill folder; they are never shared with other skills.
 - **Flags are numbered and stable.** Old released notes keep the numbers their release used; new flags take the next free number.
 - **Candidate, not a verdict**, always. No flag may be written as a mechanical find-and-replace.
 - **Quoted source text is quoted; paraphrase is marked as such.** Verify any new quotation against the actual edition before adding it.
-- **Propose-first is the default.** Embedded mode is the only mode that returns final text without a gate, and it is always the caller's choice, never the skill's.
+- **Propose-first is the default.** Embedded mode is the only mode that returns final output without a gate. Line-editor and voice-consistency return the final text in embedded mode; structural-edit returns a plan only. It is always the caller's choice, never the skill's.
 - Run `python3 scripts/validate-package.py` before pushing.
 
 ## Editing a skill
