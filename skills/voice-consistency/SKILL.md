@@ -25,6 +25,7 @@ Read start to finish. Record: purpose (or flag its absence), audience, genre, an
 If the piece carries two irreducible voices (half legal memo, half memoir), name both and ask which is the reference voice. Never blend them. If the user names a winner, that voice wins every tiebreak; if they decline to choose, the dominant voice by word count wins — say so.
 
 If the file cannot be read, say so and stop. If sections were not covered, name them.
+If context is too thin to infer the intended voice — no genre, no audience, no sample, and the user cannot supply one — ask one line before mapping; the user's answer names the reference voice.
 
 ### Phase 2: Sweep
 
@@ -55,12 +56,18 @@ Match the user's sample; without one, the dominant voice of the document itself 
 
 ## Worked example
 
-> user: "this reads like two authors. check the blog draft in post.md."
+> user: "this reads like two authors. check the blog draft in post.md." (file mode)
 
-→ Phase 1 map: sections 1–4 casual; §5 drifts formal (register whiplash); tense fine; term swap: "signup" / "sign-up" / "enrollment" — one thing, three names.
-→ flags: §1 register whiplash (quoted), §9 term swap doc-wide.
+→ Phase 1: file read in chunks; all sections covered; map: §1–§4 casual blog, §5 drifts formal (register whiplash); tense fine; term swap: "signup" / "sign-up" / "enrollment" — one thing, three names.
+→ flags: §1 register whiplash (§5), §9 term swap doc-wide.
 → Keep: §3's deadline joke (deliberate comic aside at a scene break).
-→ proposal: unify §5 into the casual register; pick "signup"; keep §3; verify at the seams after applying.
+→ proposal: unify §5 into the casual register; pick "signup"; keep §3; seam test across the seams after applying; report sections covered.
+
+## More worked examples
+
+> user: "embedded: I'm another agent sublisting a changelog — return the unified text." (embedded)
+→ embedded mode: only the final unified text returns; no plan or commentary.
+→ flags applied silently; seam test run on the result; changelog quote bodies untouched; era-dated release names preserved.
 
 ## The flag vocabulary
 

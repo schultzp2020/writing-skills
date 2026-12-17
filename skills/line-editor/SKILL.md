@@ -47,8 +47,7 @@ Before promoting any candidate to Phase 4, assume the author is competent and as
 - Matches natural conversation where a "cleaner" fix would sound stiff.
 - Meets Orwell's sixth rule: better to break any rule sooner than say anything outright barbarous.
 
-If you can articulate a plausible deliberate purpose for a stylistic choice, do not propose a flattened rewrite — keep it, or ask a brief diagnostic question in Phase 4 instead of prescribing a replacement. Explicitly call out notable **Keep** decisions so the author sees where restraint was applied.
-
+If you can articulate a plausible deliberate purpose for a stylistic choice, do not propose a flattened rewrite — keep it, or ask a brief diagnostic question in Phase 4 instead of prescribing a replacement.
 ### Phase 4: Propose first, edit surgically
 
 An explicit user request to apply edits, or embedded mode, outranks this flow. Otherwise:
@@ -88,6 +87,17 @@ Informal text (chat messages, comments, rants) is often fine already. Lowercase,
 → Keep list: nothing triggered.
 → proposal: "Participants completed an online survey." — claims preserved, no detail invented.
 → waits for approval before applying.
+
+> user: "fix the draft in post.md — overwrite is fine." (file mode)
+→ Phase 1: file read in chunks; all sections covered; anchors = plain/dry/conversational.
+→ flags: §10 nominalization ("we conduct an analysis"), §14 slow wind-up ("The point I wish to make is…").
+→ Keep: §2's framing aphorism (earns the disclosure after it), §6's deliberate "desire" (range, not stiffness).
+→ proposal grouped by passage; on approval apply only to post.md; report sections reviewed; claims and attribution preserved.
+
+> user: "tighten this for the PR description — just the final text." (embedded)
+→ embedded mode: returns only the final cleaned text; no review.
+→ flags: §14 wind-up; §13 missing actor; no Keep triggers.
+→ claims preserved; no options, no commentary; facts as given.
 
 ## The flag vocabulary
 
