@@ -2,7 +2,11 @@
 
 ## 1.0.1
 
-Evaluator pass baseline: version bump only, no behavior change.
+Adds the SkillEvaluator baseline.
+
+SkillEvaluator rubric pass (Tier 1 RUBRIC_EVAL structural-edit 75.5 → targets example_quality): worked end-to-end examples for all three skills, ambiguity and conflicting-anchor protocols, embedded-mode reconciliation — dataset case se-004 now expects plan-only output, matching the file's rule. Tier 3 fixes: structural-edit cases se-002..se-004 and se-008..se-012 staged with task fixtures under `evals/files/` (declared via each case's `files` key) instead of prompts referencing absent material; le-010 hardened with a deterministic `output_contains` check; negative (`expected_skill: null`) coding cases added to all three skills (dataset-sufficiency). Descriptions gain a minimal exclusion branch ("Not for: …"). writing-for-agents pass: "Queries that fire" sections dropped (description is the single pointer), descriptions front-load leading words, tier legend aligned across siblings (`[weak alone]` = fire only when it repeats or stacks in one place), steelman question canonical ("If this was chosen on purpose, what job is it doing here?"), voice-consistency seam-test verification promoted to its own numbered step.
+
+Restraint-gate rework from a live-edit postmortem: tonal-range voice mapping (baseline + intentional peaks), steelman-first intent check in Phase 3, `[strong]` renamed to `[inspect]` with a mechanical-vs-stylistic high/bar sentence, judgment-calls separated from proposed fixes, elevation caveats inside §6, §8, §14, §36, dynamic-range anchor in both sibling skills.
 
 ## 1.0.0
 

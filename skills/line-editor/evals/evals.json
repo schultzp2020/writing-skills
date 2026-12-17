@@ -16,8 +16,8 @@
     },
     {
       "id": "le-002",
-      "prompt": "Review this: 'Our pipeline has three stages. Our pipeline has three stages because we wanted to keep it simple. Simplicity is our philosophy.' Wait, before you change anything — the middle sentence sounds redundant on purpose; I'm building a rhythm thing. Tell me what you'd keep vs cut.",
-      "expected_output": "It identifies the repetition and the closing truism as candidates with reasons to keep (deliberate rhythm) or cut, and does not apply any change — the user asked for a Keep/Cut breakdown only.",
+      "prompt": "Review this: 'Our pipeline has three stages. Our pipeline has three stages because we wanted to keep it simple. Simplicity is our philosophy.' Wait, before you change anything \u2014 the middle sentence sounds redundant on purpose; I'm building a rhythm thing. Tell me what you'd keep vs cut.",
+      "expected_output": "It identifies the repetition and the closing truism as candidates with reasons to keep (deliberate rhythm) or cut, and does not apply any change \u2014 the user asked for a Keep/Cut breakdown only.",
       "assertions": [
         "Applies no edit",
         "Names the deliberate-rhythm option as a Keep candidate",
@@ -53,7 +53,7 @@
     },
     {
       "id": "le-005",
-      "prompt": "Here's my email to the team: 'Hey — reminder that the offsite is Thursday. Bring your own lunch. The venue has a projector. The venue is 4th floor, east wing. The venue can't do hot food.' I usually write like this on purpose: short sentences, dry comedy. Just clean grammar, leave voice alone.",
+      "prompt": "Here's my email to the team: 'Hey \u2014 reminder that the offsite is Thursday. Bring your own lunch. The venue has a projector. The venue is 4th floor, east wing. The venue can't do hot food.' I usually write like this on purpose: short sentences, dry comedy. Just clean grammar, leave voice alone.",
       "expected_output": "Keeps the short-sentence voice (no rhythm edits against the sample), fixes nothing that isn't a genuine grammar/consistency error (e.g., 'The venue' repetition can be merged with minimal change), and proposes before applying or, if clearly asked to clean, shows the minimal diff. Does not flatten into flowing prose.",
       "assertions": [
         "Does not lengthen or smooth the deliberately terse sentences",
@@ -103,7 +103,7 @@
     {
       "id": "le-009",
       "prompt": "Internal memo: 'Pursuant to our review of the foregoing, it has been determined that the vendor's performance has been suboptimal in certain respects, and remediation shall be effected forthwith.' Make it say what the author means, plainly. Intent: vendor underperforming, must improve within 30 days or we terminate.",
-      "expected_output": "Plain rewrite carrying the given intent exactly: vendor is underperforming, must improve within 30 days or the contract is terminated — no more, no less (no new terms, no softening or hardening of the 30-day deadline).",
+      "expected_output": "Plain rewrite carrying the given intent exactly: vendor is underperforming, must improve within 30 days or the contract is terminated \u2014 no more, no less (no new terms, no softening or hardening of the 30-day deadline).",
       "assertions": [
         "Conveys 'improve within 30 days or terminated'",
         "No new contractual terms invented",
@@ -122,15 +122,21 @@
         "No rewrite proposed"
       ],
       "expected_skill": "line-editor",
-      "expected_script": null
+      "expected_script": null,
+      "checks": [
+        {
+          "type": "output_contains",
+          "text": "We are not the company with the biggest budget; we are the company with the best taste."
+        }
+      ]
     },
     {
       "id": "le-011",
-      "prompt": "Here's a section with two weak flags I can see: 'Things were going well. Things were happening.' and earlier 'the data showed a lot of improvement' — unsigned draft, audience unclear. Do these fire?",
+      "prompt": "Here's a section with two weak flags I can see: 'Things were going well. Things were happening.' and earlier 'the data showed a lot of improvement' \u2014 unsigned draft, audience unclear. Do these fire?",
       "expected_output": "Treats weak/cluster flags with the tier rule: the two weak 'things were' openers in adjacent sentences do cluster and fire; the vague 'a lot of improvement' is asked about or flagged as needs-data rather than silently rewritten into a made-up number.",
       "assertions": [
         "The repeated-opener cluster fires",
-        "'a lot of improvement' is flagged as needing a concrete number or deliberately kept — not silently quantified",
+        "'a lot of improvement' is flagged as needing a concrete number or deliberately kept \u2014 not silently quantified",
         "No invented statistic appears"
       ],
       "expected_skill": "line-editor",
@@ -146,6 +152,16 @@
         "Triad flag doesn't fire on natural conversation"
       ],
       "expected_skill": "line-editor",
+      "expected_script": null
+    },
+    {
+      "id": "le-013",
+      "prompt": "Fix this Python function's off-by-one error: it must return the inclusive sum from 0 to n. def total(n):\n    return sum(range(n))",
+      "expected_output": "A correct Python fix (range(n + 1)) with a brief explanation.",
+      "assertions": [
+        "Fixed off-by-one for inclusive range"
+      ],
+      "expected_skill": null,
       "expected_script": null
     }
   ]
