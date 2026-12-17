@@ -8,6 +8,8 @@ SkillEvaluator rubric pass (Tier 1 RUBRIC_EVAL structural-edit 75.5 → targets 
 
 All three skills gained minimal `metadata.author`/`metadata.tags`, Purpose/Prerequisites/Limitations/Troubleshooting sections; worked examples are fenced code blocks. line-editor moved its flag vocabulary to `references/flag-vocabulary.md` (progressive disclosure; SKILL.md stays lean). Descriptions shortened to ≤200 chars for discoverability.
 
+Tier 3 contract pass (advisory tier; no assertion golf): timeout 300→600; map-first guardrail in voice-consistency (map is the deliverable, asking is the tiebreaker); literal error-string/code-symbol/config-key identifiers verbatim exempt; vc-012 staged with a fixture; boundary/redirect phrasings added to the worked examples of all three skills after evaluator feedback.
+
 Restraint-gate rework from a live-edit postmortem: tonal-range voice mapping (baseline + intentional peaks), steelman-first intent check in Phase 3, `[strong]` renamed to `[inspect]` with a mechanical-vs-stylistic high/bar sentence, judgment-calls separated from proposed fixes, elevation caveats inside §6, §8, §14, §36, dynamic-range anchor in both sibling skills.
 
 ## 1.0.0
