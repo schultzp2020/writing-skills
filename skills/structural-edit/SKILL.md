@@ -59,7 +59,7 @@ Match the piece's dominant register in any added connective tissue (signposts, t
 > user: "does this essay build? sections: 1 hook (~200w), 2 industry history (~1800w), 3 competitors (~1500w), 4 our three options (~600w each), 5 the ask ($2M)."
 
 → outline-as-written: §1 hook | §2 history | §3 competitors | §4 options | §5 ask ($2M)
-→ flags: §1 buried thesis (the $2M ask arrives at the very end), §6 sagging middle (§2–§3 dwarf §4–§5), §9 repeated claim ("the market is ready" in §3 and §5), §14 section without a job (§2).
+→ flags: flag 1 (buried thesis — the $2M ask arrives last), flag 6 (sagging middle — §2–§3 dwarf §4–§5), flag 9 (repeated claim — "the market is ready" in §3 and §5), flag 14 (section without a job — §2).
 → proposal (outline-to-outline diff): move §5 forward ("ask, then prove"); compress §2 to ~400w; replace §3 with a competitor table; fold §3's claim into §5; §4 unchanged.
 → waits for approval; writes <name>.edited.md; reports what moved and what was cut.
 
