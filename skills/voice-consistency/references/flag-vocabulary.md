@@ -13,7 +13,7 @@ Map: A. register and tone · B. person and viewpoint · C. tense and mood · D. 
 ### B. Person and viewpoint
 
 4. **Person drift** [inspect] — I ↔ we ↔ you swaps mid-argument. (Zinsser, oneness of pronoun.)
-5. **POV distance drift** [inspect] — "She noticed the door was ajar" ↔ "The door was ajar" in one narrator. (Same principle as characters-as-subjects, extended to narrator distance.)
+5. **POV distance drift** [inspect] — "She noticed the door was ajar" ↔ "The door was ajar" in one narrator. (Narrator distance, not narrator presence.)
 6. **Addressing the reader uninvited** [cluster] — "you will recall…" in reference docs. → recast as statement.
 
 ### C. Tense and mood

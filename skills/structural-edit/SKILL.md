@@ -38,7 +38,7 @@ Does not edit sentences. Cannot reconcile a contradiction between competing clai
 If the purpose is missing, ask for it in one line. If the user cannot state one, use the explicit audience as the proxy. Ask, never invent.
 If the file cannot be read, say so and stop. If sections were not covered, name them.
 
-Read the whole piece. Record: purpose, audience, genre, and the voice anchors (3–5 traits to protect — map both the writer's baseline and their intentional peaks; map the writer's baseline and their intentional peaks; shifting up in gravity for a heavy claim is range, not inconsistency). Then produce the outline as written: one bullet per section (≤15 words — thesis | job), the thesis sentence or [none], and the implied order. Compare against the outline the stated purpose demands, as a two-column table (as-written | as-needed).
+Read the whole piece. Record: purpose, audience, genre, and the voice anchors (3–5 traits to protect — map the writer's baseline and their intentional peaks; shifting up in gravity for a heavy claim is range, not inconsistency). Then produce the outline as written: one bullet per section (≤15 words — thesis | job), the thesis sentence or [none], and the implied order. Compare against the outline the stated purpose demands, as a two-column table (as-written | as-needed).
 
 ### Phase 2: Diagnose
 
@@ -49,8 +49,6 @@ Sweep the flag vocabulary in `references/flag-vocabulary.md` (§1–§15) agains
 Assume the current order is deliberate design until proven otherwise — ask: **"If this was chosen on purpose, what job is it doing here?"** before proposing a change. Order is part of meaning. A deliberate chronology, in-medias-res opening, a loaded word withheld to the reveal — keep.
 
 ### Phase 4: Propose, then apply by consent
-
-Errors and bad states: file unreadable → stop and report coverage; missing purpose → ask one line; ambiguous authorization → ask, never guess; contradiction found → report it, do not reconcile silently.
 
 An explicit request to apply outranks waiting; otherwise wait for approval. This phase distinguishes three states: proposal; approved revision in a new file; explicitly authorized overwrite of the original. (Approving the proposal authorizes a new file; overwriting the original takes the word 'overwrite')
 
