@@ -114,6 +114,9 @@ Informal text is often fine already; its register is lowercase, fragments, empha
 → flags: §14 wind-up; §13 missing actor; no Keep triggers.
 → claims preserved; no options, no commentary; facts as given.
 
+**Other phrasings that fire it:** "tighten this" · "what's wrong with this paragraph" · "clean up my draft, keep my voice" · "cut the wind-ups" · "the rhythm here feels off".
+**Boundary cases — no fire, or a redirect:** "write this from scratch" (drafting; decline) · "is this claim accurate?" (fact-check; decline) · "restructure the argument" (order work; out of scope) · "turn this into an outline" (order work; out of scope).
+
 ```
 ## Flag vocabulary
 `references/flag-vocabulary.md` holds the full map and all 36 flags.

@@ -85,6 +85,9 @@ Match the user's sample; without one, the dominant voice of the document itself 
 → embedded mode: only the final unified text returns; no plan or commentary.
 → flags applied silently; seam test run on the result; changelog quote bodies untouched; era-dated release names preserved.
 
+**Other phrasings that fire it:** "reads like two authors" · "keep the terminology consistent" · "my tone whiplashes between sections" · "same concept, three names — fix it" · "is my style sheet holding?" (implicit; same workflow).
+**Boundary cases — no fire, or a redirect:** "restructure the argument" (order work; decline) · "shorten this" (wording work; out of scope) · "fix just this one paragraph" (sentence-level; out of scope) · "write my weekly note" (drafting; decline).
+
 ```
 ## The flag vocabulary
 
