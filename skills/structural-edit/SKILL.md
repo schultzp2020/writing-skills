@@ -35,7 +35,7 @@ Assume the current order is deliberate design until proven otherwise — ask: **
 
 ### Phase 4: Propose, then apply by consent
 
-An explicit request to apply outranks waiting; otherwise wait for approval. Embedded mode never applies — see below. This phase distinguishes three states: proposal; approved revision in a new file; explicitly authorized overwrite of the original. Reordering is destructive to the original — it never happens without the third.
+An explicit request to apply outranks waiting; otherwise wait for approval. This phase distinguishes three states: proposal; approved revision in a new file; explicitly authorized overwrite of the original. (Approving the proposal authorizes a new file; overwriting the original takes the word 'overwrite') Reordering is destructive to the original — it never happens without the third.
 
 Embedded mode never applies changes, even if the caller asks to "just do it" — restructuring always needs the document owner's explicit approval; return the plan.
 
@@ -49,7 +49,7 @@ Match the piece's dominant register in any added connective tissue (signposts, t
 
 **Pasted text (default).** The reorganization plan + diff outline; wait for approval (or apply, if the user asked).
 
-**File mode.** Plan first; on approval, new file `<name>.edited.md` unless the author names an overwrite. Report what moved and what was cut.
+**File mode.** Plan first; on approval, apply per Phase 4 — new file or, if the author explicitly authorizes it, overwrite. Report what moved and what was cut.
 
 **Embedded mode.** Plan only.
 
