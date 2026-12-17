@@ -1,7 +1,7 @@
 ---
 name: line-editor
 description: |
-  Line editing of finished drafts. Use when tightening clarity, rhythm, and coherence without flattening the author's voice. Triggers: buried subjects, deadwood, wind-ups, echo clusters. Not for: drafting or research.
+  Line editing of finished drafts. Use when tightening clarity, rhythm, and coherence without flattening the author's voice. Triggers: buried subjects, deadwood, wind-ups. Not for: drafting.
 license: MIT
 metadata:
   version: "1.0.1"
@@ -106,7 +106,7 @@ Informal text is often fine already; its register is lowercase, fragments, empha
 > user: "fix the draft in post.md — overwrite is fine." (file mode)
 → Phase 1: file read in chunks; all sections covered; anchors = plain/dry/conversational.
 → flags: §10 nominalization ("we conduct an analysis"), §14 slow wind-up ("The point I wish to make is…").
-→ Keep: flag 14 — the framing aphorism earning the disclosure after it, §6's deliberate "desire" (range, not stiffness).
+→ Keep: §14's framing aphorism earning the disclosure after it, §6's deliberate "desire" (range, not stiffness).
 → proposal grouped by passage; on approval apply only to post.md; report sections reviewed; claims and attribution preserved.
 
 > user: "tighten this for the PR description — just the final text." (embedded)

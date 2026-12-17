@@ -73,11 +73,11 @@ Match the piece's dominant register in any added connective tissue (signposts, t
 ## Worked example
 
 ```text
-> user: "does this essay build? sections: 1 hook (~200w), 2 industry history (~1800w), 3 competitors (~1500w), 4 our three options (~600w each), 5 the ask ($2M)."
+> user: "does this essay build? sections: Section 1 hook (~200w), Section 2 industry history (~1800w), Section 3 competitors (~1500w), Section 4 our three options (~600w each), Section 5 the ask ($2M)."
 
-→ outline-as-written: §1 hook | §2 history | §3 competitors | §4 options | §5 ask ($2M)
-→ flags: flag 1 (buried thesis — the $2M ask arrives last), flag 6 (sagging middle — §2–§3 dwarf §4–§5), flag 9 (repeated claim — "the market is ready" in §3 and §5), flag 14 (section without a job — §2).
-→ proposal (outline-to-outline diff): move §5 forward ("ask, then prove"); compress §2 to ~400w; replace §3 with a competitor table; fold §3's claim into §5; §4 unchanged.
+→ outline-as-written: Section 1 hook | Section 2 history | Section 3 competitors | Section 4 options | Section 5 ask ($2M)
+→ flags: §1 buried thesis (the $2M ask arrives last), §6 sagging middle (§2–§3 dwarf §4–§5), §9 repeated claim ("the market is ready" in §3 and §5), §14 section without a job (§2).
+→ proposal (outline-to-outline diff): move Section 5 to the front ("ask, then prove"); compress Section 2 to ~400w; replace Section 3 with a competitor table; fold Section 3's claim into Section 5; Section 4 unchanged.
 → waits for approval; writes <name>.edited.md; reports what moved and what was cut.
 
 > user: "apply the restructure to post.md — overwrite it." (file mode)
