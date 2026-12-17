@@ -2,7 +2,7 @@
 
 Three agent skills for editing existing prose, built on the same format as [Humanizer](https://github.com/blader/humanizer): a candidate-only pass, a restraint gate, and source-grounded diagnostics. Use them in Claude Code, Codex, Pi, or any agent that supports skills.
 
-**Line Editor** — line-level tightening without flattening the author's voice. Thirty-six flags across cut/economy, actor-action alignment, Orwell's diagnostics, flow, and register, each with a tier tag (`[strong]`, `[cluster]`, `[weak alone]`) and a one-example fix. Reads the whole piece, states the voice anchors, proposes grouped findings, waits for approval.
+**Line Editor** — line-level tightening without flattening the author's voice. Thirty-six flags across cut/economy, actor-action alignment, Orwell's diagnostics, flow, and register, each with a tier tag (`[inspect]`, `[cluster]`, `[weak alone]`) and a one-example fix. Reads the whole piece, states the voice anchors, proposes grouped findings, waits for approval.
 
 **Voice Consistency** — one voice from first line to last. Finds register whiplash, person/POV/tense drift, term swap, style-sheet drift, and repeated boilerplate across sections. Chained to nothing; reads the piece against its own dominant voice.
 
@@ -35,7 +35,7 @@ Once installed, invoke with `/line-editor`, `/voice-consistency`, or `/structura
 npx skills add schultzp2020/writing-skills --global --agent '*'
 ```
 
-**Manual:** copy each `skills/<name>/SKILL.md` into your agent's skill folder.
+**Manual:** copy each skill folder (`skills/<name>/`, including any `references/`) into your agent's skill folder.
 
 ## Usage
 
@@ -54,9 +54,9 @@ npx skills add schultzp2020/writing-skills --global --agent '*'
 [paste the outline or the draft]
 ```
 
-All three read the whole piece before flagging anything, group findings by pattern with before/after examples, and wait for approval before touching text — except embedded mode, where another task consumes the output (writes the final text only). File mode changes prose only: code blocks, inline code, commands, paths, YAML metadata, data, and link targets stay verbatim.
+All three read the whole piece before flagging anything, group findings by pattern with before/after examples, and wait for approval before touching text — except embedded mode — line-editor and voice-consistency return the final text only; structural-edit returns a plan only. File mode changes prose only: code blocks, inline code, commands, paths, YAML metadata, data, and link targets stay verbatim.
 
-Each skill carries its sources inline (Zinsser, Orwell, Lanham, Williams, Zinsser, Digital.gov, Dreyer, Pinker): verified quotations where marked, paraphrase elsewhere, full citations at the end of each file. No network fetch is needed to run them.
+Each skill carries its sources inline (Lanham, Digital.gov, Orwell, Williams, Zinsser, Dreyer, Pinker): verified quotations where marked, paraphrase elsewhere, full citations at the end of each file. No network fetch is needed to run them. All three keep their flag vocabulary in `references/flag-vocabulary.md` (progressive disclosure); SKILL.md stays the workflow, not a laundry list.
 
 ## House rules
 
@@ -69,7 +69,7 @@ These constraints are deliberate; keep them when editing the repo:
 
 ## Skill evaluation
 
-Each skill ships with an `evals/` folder (`EVAL.md` guidance plus `evals.json` dataset of 12 cases) run by [NVIDIA SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) in CI: `.github/workflows/skill-checks-all-tiers.yml` (tiers 1, 2, 3; min score 70) and `.github/workflows/feedback-all-tiers.yml` (annotates failures on PRs). Both are pinned to reviewed SHAs and kept current by Dependabot (the `skillevaluator` group; the rest by the `github-actions` group).
+Each skill ships with an `evals/` folder (`EVAL.md` guidance plus 13 cases each (a negative, non-trigger case per skill)) run by [NVIDIA SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) in CI: `.github/workflows/skill-checks-all-tiers.yml` (tiers 1, 2, 3; min score 70) and `.github/workflows/feedback-all-tiers.yml` (annotates failures on PRs). Both are pinned to reviewed SHAs and kept current by Dependabot (the `skillevaluator` group; the rest by the `github-actions` group).
 
 The workflow runs in the `skillevaluator` environment. To enable it on a fork or a fresh clone, create that environment with two secrets: `OPENAI_API_KEY` and `ENMAAS_API_KEY`. CI passes without them only for the `Check package` job; the SkillEvaluator job will fail closed on PRs that need it.
 

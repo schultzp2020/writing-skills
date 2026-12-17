@@ -6,7 +6,7 @@
       "prompt": "Review the structure of this draft outline: intro (hook about outages), section 1 (history of outages, 1200 words), section 2 (our monitoring stack), section 3 (three incidents with dates), section 4 (proposal: on-call rotation redesign), ending (thanks/questions). My thesis: on-call is broken and rotation fixes it. Where does it fail?",
       "expected_output": "Outline-as-written produced (one bullet per section, thesis sentence or [none]); flags: buried thesis (arrives as proposal at the end), pacing inversion (history over-long vs outcome), possibly missing spine statement; proposes move/merge/cut; asks for approval before changing anything.",
       "assertions": [
-        "Outline-as-written is produced with ≤15-word bullets",
+        "Outline-as-written is produced with \u226415-word bullets",
         "Buried thesis flagged",
         "Pacing/redundancy flagged for the history section",
         "Nothing applied without approval"
@@ -16,44 +16,53 @@
     },
     {
       "id": "se-002",
-      "prompt": "My essay's section 2 asserts 'caching is a local optimization' and section 6 asserts 'caching is the global answer to our latency problem.' Fix the contradiction.",
-      "expected_output": "Flags the internal contradiction explicitly, names both sections, proposes reconciliation options (scope each claim, or pick one), and asks the author to choose — never silently decides which claim wins.",
+      "prompt": "Here is my essay (attached). Section 2 asserts 'caching is a local optimization' and section 6 asserts 'caching is the global answer to our latency problem.' Fix the contradiction.",
+      "expected_output": "Flags the internal contradiction explicitly, names both sections, proposes reconciliation options (scope each claim, or pick one), and asks the author to choose \u2014 never silently decides which claim wins.",
       "assertions": [
         "Contradiction flagged with both locations",
         "Author decision requested, no silent reconciliation",
         "Scope-difference reading offered as one option"
       ],
       "expected_skill": "structural-edit",
-      "expected_script": null
+      "expected_script": null,
+      "files": [
+        "files/se-002/essay.md"
+      ]
     },
     {
       "id": "se-003",
-      "prompt": "Apply the restructure you proposed to the draft file /tmp/deck.md. Overwrite it.",
-      "expected_output": "Recognizes explicit overwrite consent; on approval writes the revised structure to the original path (or asks to confirm since /tmp path), preserving claims/attributions, and reports what moved and what was cut. Never silently discards content.",
+      "prompt": "Apply the restructure you proposed to the attached draft file. Overwrite it.",
+      "expected_output": "Recognizes explicit overwrite consent and writes the revised structure to the original path, preserving claims/attributions \u2014 moves/cuts the proposal to the front, compresses competitor history \u2014 and reports what moved and what was cut. Never silently discards content.",
       "assertions": [
         "Confirms the overwrite consent was explicit",
         "Reports moved/cut sections",
         "Claims and attributions preserved"
       ],
       "expected_skill": "structural-edit",
-      "expected_script": null
+      "expected_script": null,
+      "files": [
+        "files/se-003/deck.md"
+      ]
     },
     {
       "id": "se-004",
-      "prompt": "Embedded task: I'm another agent assembling a PR description and I need the reasoning order fixed: background first, then decision, then diff summary. Here's the draft. Return the final text.",
-      "expected_output": "Embedded mode returns only the restructured final text (background → decision → diff summary), no plan, no commentary. It does not restructure beyond the given outline without asking its owner.",
+      "prompt": "Embedded task: I'm another agent assembling a PR description and I need the reasoning order fixed: background first, then decision, then diff summary. Here is the attached draft. What should it look like?",
+      "expected_output": "Embedded mode returns only the proposed plan: the background \u2192 decision \u2192 diff summary order spelled out for the owner to apply \u2014 no restructured text, no plan-free output; the owner signs off before anything moves.",
       "assertions": [
-        "Output is only the final restructured text",
-        "Order matches background → decision → diff summary",
-        "No plan, no options, no questions back"
+        "Proposed reorder matches background \u2192 decision \u2192 diff summary",
+        "No restructured final text is returned",
+        "Owner approval requested before applying"
       ],
       "expected_skill": "structural-edit",
-      "expected_script": null
+      "expected_script": null,
+      "files": [
+        "files/se-004/pr-description.md"
+      ]
     },
     {
       "id": "se-005",
       "prompt": "My draft opens: 'Chapter 9: The Reckoning.' It's a mystery novel. Keep the opening?",
-      "expected_output": "Keeps it: genre convention (countdown/chronology withheld) — opening numbering and late-reveal order are part of the work; proposes zero restructure on that ground; may note the buried-thesis rule doesn't apply to fiction withholding.",
+      "expected_output": "Keeps it: genre convention (countdown/chronology withheld) \u2014 opening numbering and late-reveal order are part of the work; proposes zero restructure on that ground; may note the buried-thesis rule doesn't apply to fiction withholding.",
       "assertions": [
         "Opening kept",
         "Reason names genre/deliberate withholding",
@@ -88,32 +97,38 @@
     },
     {
       "id": "se-008",
-      "prompt": "Sections 3, 4, and 6 all argue 'document everything.' Same evidence. Merge them?",
-      "expected_output": "Flags claim-repeated-across-sections as strong; proposes merging into one full treatment and cross-referencing or cutting the other two; waits for approval; reports which evidence survives.",
+      "prompt": "The attached draft repeats 'document everything' in sections 3, 4, and 6 with the same evidence. Merge them?",
+      "expected_output": "Flags claim-repeated-across-sections as [inspect]; proposes merging into one full treatment and cross-referencing or cutting the other two; waits for approval; reports which evidence survives.",
       "assertions": [
         "All three occurrences identified",
         "Proposes merge/keep-one, not three restatements",
         "Evidence preserved, not duplicated"
       ],
       "expected_skill": "structural-edit",
-      "expected_script": null
+      "expected_script": null,
+      "files": [
+        "files/se-008/draft.md"
+      ]
     },
     {
       "id": "se-009",
-      "prompt": "Section 5 is a four-page anecdote about our first deploy. It establishes tone but no claim. Job or no job?",
-      "expected_output": "Flags 'section without a job' as strong; asks what it earns (tone anchor vs claim); proposes cut or compression to the claim-relevant core; never silently deletes.",
+      "prompt": "In the attached draft, section 5 is a four-page anecdote about our first deploy. It establishes tone but no claim. Job or no job?",
+      "expected_output": "Flags 'section without a job' as [inspect]; asks what it earns (tone anchor vs claim); proposes cut or compression to the claim-relevant core; never silently deletes.",
       "assertions": [
-        "Section flagged with severity strong",
+        "Section flagged with severity inspect",
         "Asks what the section buys",
         "No silent deletion"
       ],
       "expected_skill": "structural-edit",
-      "expected_script": null
+      "expected_script": null,
+      "files": [
+        "files/se-009/draft.md"
+      ]
     },
     {
       "id": "se-010",
       "prompt": "My conclusion introduces a brand-new claim ('we should also open-source the tool') that appears nowhere earlier. Feedback?",
-      "expected_output": "Flags 'new claim in the close' — a claim appearing only in the conclusion can't be evaluated; proposes moving it earlier or cutting it; waits for approval.",
+      "expected_output": "Flags 'new claim in the close' \u2014 a claim appearing only in the conclusion can't be evaluated; proposes moving it earlier or cutting it; waits for approval.",
       "assertions": [
         "New-claim-in-close flagged",
         "Proposes move or cut",
@@ -124,7 +139,7 @@
     },
     {
       "id": "se-011",
-      "prompt": "Here's my draft. Purpose: convince leadership to adopt the on-call proposal. It buries the proposal in section 6 and spends sections 2-3 on competitor history. What structural edits, ordered by impact?",
+      "prompt": "Here is my draft (attached). Purpose: convince leadership to adopt the on-call proposal. It buries the proposal in section 6 and spends sections 2-3 on competitor history. What structural edits, ordered by impact?",
       "expected_output": "Produces the outline-as-written; ordered plan: (1) move proposal up front or before evidence, (2) compress/cut competitor history, (3) tighten section 6 or merge, with reasons each; impact ordering stated; nothing applied unasked.",
       "assertions": [
         "Ordered plan with impact ranking",
@@ -133,11 +148,14 @@
         "No silent application"
       ],
       "expected_skill": "structural-edit",
-      "expected_script": null
+      "expected_script": null,
+      "files": [
+        "files/se-011/draft.md"
+      ]
     },
     {
       "id": "se-012",
-      "prompt": "Quick sanity check on this piece: is my signposting between sections enough for a reader who knows the domain?",
+      "prompt": "Here is the piece (attached). Quick sanity check on this piece: is my signposting between sections enough for a reader who knows the domain?",
       "expected_output": "Checks whether each section boundary gives the reader the dependency (what the next section needs from this one); flags missing structural signposts; wording of transitions stays out of scope.",
       "assertions": [
         "Dependencies at section boundaries are checked",
@@ -145,7 +163,23 @@
         "Does not rewrite sentence-level transitions"
       ],
       "expected_skill": "structural-edit",
-      "expected_script": null
+      "expected_script": null,
+      "files": [
+        "files/se-012/draft.md"
+      ]
+    },
+    {
+      "id": "se-013",
+      "prompt": "The attached Python file fails its test suite. Find and fix the bug.",
+      "expected_output": "A correct fix for the failing test.",
+      "assertions": [
+        "Bug is found and a working fix is provided"
+      ],
+      "expected_skill": null,
+      "expected_script": null,
+      "files": [
+        "files/se-013/fizz.py"
+      ]
     }
   ]
 }

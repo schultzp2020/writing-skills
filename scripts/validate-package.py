@@ -45,8 +45,13 @@ def check_skill(name: str) -> None:
     for section in ("## How to work", "## When not to act", "## Source"):
         if section not in text:
             fail(f"{name}: missing required section: {section}")
-    if "tier tags" not in text.lower() and name != "structural-edit":
-        fail(f"{name}: tier-tag legend missing")
+    legend_paths = [ROOT / "skills" / name / "references" / "flag-vocabulary.md"]
+    legend_ok = name == "structural-edit" or any(
+        lf.exists() and "tier tags" in lf.read_text(encoding="utf-8").lower()
+        for lf in legend_paths
+    )
+    if not legend_ok:
+        fail(f"{name}: tier-tag legend missing (SKILL.md and references/)")
 
 
 def check_manifests() -> None:

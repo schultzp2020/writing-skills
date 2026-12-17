@@ -19,6 +19,6 @@
 
 ## Negative coverage
 - A well-structured piece with a deliberate chronology passes clean — no manufactured restructuring.
-- A single cosmetic ordering nit is not [strong]; it does not block.
+- A single cosmetic ordering nit is not [inspect]; it does not block.
 - A structural critique does not silently rewrite sentences; wording is out of scope.
 - A contradiction the author must arbitrate is never auto-resolved.
