@@ -17,7 +17,7 @@ permissions:
   actions: read
 jobs:
   skills:
-    uses: NVIDIA/SkillEvaluator/.github/workflows/evaluate-all-tiers.yml@4ed3aecd24d368b74e9e9ea21fac08a104723667
+    uses: NVIDIA/SkillEvaluator/.github/workflows/evaluate-all-tiers.yml@f6b4357ef8d2f0fa13642cccf7db324cb0d4a7d2
     with:
       tiers: 1,2,3
       paths: skills
@@ -31,8 +31,8 @@ jobs:
       agents: opencode
       runner: ubuntu-24.04
       tools-repository: NVIDIA/SkillEvaluator
-      tools-ref: 4ed3aecd24d368b74e9e9ea21fac08a104723667
-      image: ghcr.io/nvidia/skillevaluator-tier1@sha256:8302f0d2674759782bc8f59ed78ce4a1ba3de1c4bd01e3c1c17025780f92d674
+      tools-ref: f6b4357ef8d2f0fa13642cccf7db324cb0d4a7d2
+      image: ghcr.io/nvidia/skillevaluator-tier1@sha256:5c75c7fbb74be9a5c38648031a15a29c6e7ac8a79234cb8c37edfa1ae580e011
       n-attempts: 1
       n-concurrent: 4
       timeout-minutes: 600

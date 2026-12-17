@@ -1,13 +1,11 @@
 # Tier 1 scan and report artifacts; all-tier evaluation remains separate.
 name: Skill checks
 on:
-  pull_request:
   push:
     branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
-  id-token: write
 jobs:
   skills:
     uses: NVIDIA/SkillEvaluator/.github/workflows/evaluate-skills.yml@f6b4357ef8d2f0fa13642cccf7db324cb0d4a7d2
