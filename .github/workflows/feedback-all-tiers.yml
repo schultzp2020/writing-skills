@@ -12,7 +12,7 @@ permissions:
   pull-requests: write
 jobs:
   feedback:
-    uses: NVIDIA/SkillEvaluator/.github/workflows/feedback-all-tiers.yml@f6b4357ef8d2f0fa13642cccf7db324cb0d4a7d2
+    uses: NVIDIA/SkillEvaluator/.github/workflows/feedback-all-tiers.yml@8362686dd6f268744a2ba0f969ecc4833aa70614
     with:
       tools-repository: NVIDIA/SkillEvaluator
       tools-ref: f6b4357ef8d2f0fa13642cccf7db324cb0d4a7d2
